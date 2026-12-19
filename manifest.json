@@ -1,0 +1,13 @@
+{
+  "name": "My To Do",
+  "short_name": "To Do",
+  "description": "La tua lista di cose da fare",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5fb",
+  "theme_color": "#7357f6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

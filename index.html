@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7357f6">
+  <meta name="description" content="La tua semplice lista di cose da fare.">
+  <title>My To Do</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">ORGANIZZA LA TUA GIORNATA</p>
+        <h1>My <span>To Do</span></h1>
+        <p class="subtitle">Una cosa alla volta. Ce la puoi fare.</p>
+      </div>
+      <button id="notifyBtn" class="icon-btn" type="button" aria-label="Attiva notifiche" title="Attiva notifiche">♧</button>
+    </header>
+
+    <section class="composer" aria-label="Aggiungi attività">
+      <input id="taskInput" type="text" maxlength="120" placeholder="Cosa devi fare?" autocomplete="off">
+      <button id="addBtn" class="primary" type="button">Aggiungi <span>＋</span></button>
+    </section>
+
+    <section class="toolbar">
+      <input id="searchInput" class="search" type="search" placeholder="Cerca un'attività..." aria-label="Cerca attività">
+      <div class="filters" role="group" aria-label="Filtra attività">
+        <button class="filter active" data-filter="all" type="button">Tutte</button>
+        <button class="filter" data-filter="todo" type="button">Da fare</button>
+        <button class="filter" data-filter="done" type="button">Completate</button>
+      </div>
+    </section>
+
+    <section class="stats" aria-live="polite">
+      <div><strong id="todoCount">0</strong><span>Da fare</span></div>
+      <div><strong id="doneCount">0</strong><span>Completate</span></div>
+      <div><strong id="totalCount">0</strong><span>Totali</span></div>
+    </section>
+
+    <section class="lists">
+      <div class="list-heading"><h2>Le tue attività</h2><span id="progressLabel">0% completato</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyState" class="empty">Non ci sono ancora attività. Aggiungine una qui sopra ✨</p>
+    </section>
+    <footer>Fai del tuo meglio, un passo alla volta 💜</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
